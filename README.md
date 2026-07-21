@@ -377,17 +377,3 @@ matching rows.
 5. **Reproduce the optimization** by running the `EXPLAIN ANALYZE` query, creating
    `artist_index`, and comparing the plans.
 
----
-
-##  Next Steps
-
-- Implement the two remaining advanced queries (energy-to-liveness ratio, cumulative likes).
-- Add composite indexes for multi-column filters and re-profile.
-- Build a **Power BI / Tableau** dashboard on the query results.
-- Normalize the dataset into `artists`, `albums`, and `tracks` tables and compare join performance.
-
----
-
-##  License
-
-This project is licensed under the **MIT License**.
