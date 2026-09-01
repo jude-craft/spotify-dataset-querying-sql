@@ -355,7 +355,7 @@ matching rows.
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - **Database:** PostgreSQL
 - **SQL techniques:** DDL, DML, aggregations, `CASE`, subqueries, CTEs, window functions, indexing
